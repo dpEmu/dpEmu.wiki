@@ -1,0 +1,3 @@
+** Commit Messages
+ * Start with a capital letter
+ * Describe the changes in imperative mood, e.g. =Add README= =Refactor function names=
