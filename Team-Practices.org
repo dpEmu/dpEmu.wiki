@@ -1,5 +1,4 @@
-* Team Practices
-
+* Agile methods used in dpEmu
 ** Sprint Start
 *** Backlog Grooming
 
@@ -43,7 +42,7 @@ Held by the Scrum Master.
 ** During the Sprint
 *** Task Selection
 
-Developers select tasks from the Sprint Backlog. Tasks are assigned by adding a suffix ```(<name>)``` in the title and moving it to "In Progress" state in the GitHub project tab.
+Developers select tasks from the Sprint Backlog. Tasks are assigned by adding a suffix =(<name>)= in the title and moving it to "In Progress" state in the GitHub project tab.
 
 Done independently by each developer.
 
