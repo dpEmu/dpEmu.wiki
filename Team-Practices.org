@@ -1,4 +1,4 @@
-* Agile methods used in dpEmu
+* Agile methods used by dpEmu
 ** Sprint Start
 *** Backlog Grooming
 
